@@ -2,6 +2,7 @@ import type { FC, SVGProps } from 'react';
 
 export const GithubIcon: FC<SVGProps<SVGSVGElement>> = (props) => (
 	<svg
+		aria-label="github"
 		fill="none"
 		height={16}
 		viewBox="-0.5 -0.5 16 16"

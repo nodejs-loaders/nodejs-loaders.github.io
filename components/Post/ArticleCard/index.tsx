@@ -1,6 +1,6 @@
 import type { FC } from 'react';
-import type { PostFrontmatter } from '~/types/frontmatter.ts';
-import { postSlug2Href } from '~/utils/postUtils.ts';
+import type { PostFrontmatter } from '#/types/frontmatter.ts';
+import { postSlug2Href } from '#/utils/postUtils.ts';
 
 type ArticleCardProps = PostFrontmatter & {
 	slug: string;

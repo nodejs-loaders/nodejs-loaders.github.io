@@ -1,8 +1,8 @@
 import type { Metadata } from 'next';
 import type { FC } from 'react';
-import { CategoriesSelector } from '~/components/Common/CategoriesSelector/index.tsx';
-import { ArticleCard } from '~/components/Post/ArticleCard/index.tsx';
-import { getPostsMetadata } from '~/lib/post.ts';
+import { CategoriesSelector } from '#/components/Common/CategoriesSelector/index.tsx';
+import { ArticleCard } from '#/components/Post/ArticleCard/index.tsx';
+import { getPostsMetadata } from '#/lib/post.ts';
 
 type CategoriesParams = {
 	categories?: string[];

@@ -2,6 +2,7 @@ import type { FC, SVGProps } from 'react';
 
 export const NPMIcon: FC<SVGProps<SVGSVGElement>> = (props) => (
 	<svg
+		aria-label="npm"
 		height={24}
 		viewBox="0 0 24 24"
 		width={24}

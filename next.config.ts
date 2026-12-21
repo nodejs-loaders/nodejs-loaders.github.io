@@ -2,8 +2,9 @@ import type { NextConfig } from 'next';
 import withRspack from 'next-rspack';
 
 const nextConfig: NextConfig = {
-	eslint: {
-		ignoreDuringBuilds: true,
+	agentRules: false,
+	experimental: {
+		agentUpgrade: false,
 	},
 	output: 'export',
 	typescript: {
@@ -11,6 +12,4 @@ const nextConfig: NextConfig = {
 	},
 };
 
-export default process.env.NODE_ENV === 'production'
-	? nextConfig
-	: withRspack(nextConfig);
+export default withRspack(nextConfig);

@@ -2,6 +2,7 @@ import type { FC, SVGProps } from 'react';
 
 export const Logo: FC<SVGProps<SVGSVGElement>> = (props) => (
 	<svg
+		aria-label="nodejs-loaders"
 		fill="none"
 		height={175}
 		viewBox="0 0 200 175"

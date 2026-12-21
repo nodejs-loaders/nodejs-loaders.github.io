@@ -1,5 +1,5 @@
 import type { FC } from 'react';
-import { getPostsMetadata } from '~/lib/post.ts';
+import { getPostsMetadata } from '#/lib/post.ts';
 import { ArticleCard } from '../ArticleCard/index.tsx';
 
 type LastestArticleProps = {

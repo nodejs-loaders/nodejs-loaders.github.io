@@ -1,6 +1,6 @@
 import type { FC } from 'react';
-import { getGitHubAvatarUrl, getGithubProfileUrl } from '~/utils/gitHubUtils';
-import { getAcronymFromString } from '~/utils/stringUtils';
+import { getGitHubAvatarUrl, getGithubProfileUrl } from '#/utils/gitHubUtils';
+import { getAcronymFromString } from '#/utils/stringUtils';
 import { Avatar, AvatarFallback, AvatarImage } from '../Avatar/index.tsx';
 
 type AuthorsListProps = {

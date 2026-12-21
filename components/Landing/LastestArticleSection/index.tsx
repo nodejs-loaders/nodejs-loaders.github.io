@@ -1,5 +1,5 @@
 import type { FC } from 'react';
-import { LastestArticle } from '~/components/Post/LastestArticle/index.tsx';
+import { LastestArticle } from '#/components/Post/LastestArticle/index.tsx';
 
 export const LatestArticleSection: FC = () => (
 	<section

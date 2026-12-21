@@ -1,5 +1,5 @@
 import fs from 'node:fs/promises';
-import type { PostFrontmatter } from '~/types/frontmatter.ts';
+import type { PostFrontmatter } from '#/types/frontmatter.ts';
 import { getContent } from './content.ts';
 
 export const getAllPosts = async () => {

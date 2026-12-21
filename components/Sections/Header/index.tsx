@@ -1,8 +1,8 @@
 import Link from 'next/link';
 import type { FC } from 'react';
-import { ButtonLink } from '~/components/Common/Button/Link/index.tsx';
-import { GithubIcon } from '~/components/Icons/Github.tsx';
-import { Logo } from '~/components/Icons/Logo.tsx';
+import { ButtonLink } from '#/components/Common/Button/Link/index.tsx';
+import { GithubIcon } from '#/components/Icons/Github.tsx';
+import { Logo } from '#/components/Icons/Logo.tsx';
 
 const NAVIGATION = [
 	{

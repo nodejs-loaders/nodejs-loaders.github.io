@@ -1,11 +1,11 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import type { FC } from 'react';
-import { ArticleHeader } from '~/components/Post/ArticleHeader/index.tsx';
-import { getContent } from '~/lib/content.ts';
-import { getAllPosts } from '~/lib/post.ts';
-import type { PostFrontmatter } from '~/types/frontmatter';
-import '~/styles/markdown.css';
+import { ArticleHeader } from '#/components/Post/ArticleHeader/index.tsx';
+import { getContent } from '#/lib/content.ts';
+import { getAllPosts } from '#/lib/post.ts';
+import type { PostFrontmatter } from '#/types/frontmatter';
+import '#/styles/markdown.css';
 
 type PostParams = {
 	article: string;
