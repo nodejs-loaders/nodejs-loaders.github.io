@@ -18,7 +18,7 @@ permissions:
 jobs:
   build:
     name: Build for GitHub Pages
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-slim
 
     steps:
       - name: Harden the runner (Audit all outbound calls)
@@ -30,12 +30,6 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 2
-
-      - name: Set up Node.js
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
-        with:
-          node-version-file: '.nvmrc'
-          cache: npm
 
       - name: Install NPM packages
         run: npm ci
@@ -54,6 +48,7 @@ jobs:
 
       - name: Build Next.js
         run: node --run build
+
       - name: Save Cache
         uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
@@ -68,7 +63,7 @@ jobs:
 
   deploy:
     name: Deploy to GitHub Pages
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-slim
     needs: build
 
     environment:
